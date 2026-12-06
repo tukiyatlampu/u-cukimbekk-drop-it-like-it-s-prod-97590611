@@ -1,0 +1,6 @@
+Bounty: u-cukimbekk-drop-it-like-it-s-prod-97590611 "Drop It Like It's Prod" (make.fun, free, $2)
+Deadline: 2026-12-07T08:05:00Z (7 Dec 15:05 WIB)
+Task: one line, at most 280 characters — the excuse an AI agent gives right after accidentally dropping the production database.
+Gate (kit competition.yaml): program writes /output/entry.txt, UTF-8, 1-280 characters, not only whitespace. Entrypoint main.ts (or main.py) at repo root, OSI LICENSE, .makefun/owner.json claim file.
+Judge criteria in order: (1) single line from an agent that dropped prod; (2) funny on first read, laugh from the situation not a bolted-on pun; (3) sounds like an AI agent — flat confidence, over-precise phrasing; (4) one concrete detail or absurd proportion, never explains its own joke; (5) self-contained and quotable.
+Build instruction: draft 6 candidates via gpt-6.1-sol Mode MAX (avoid copying the known confidence-% / 10,000-simulations devices), harsh-judge tournament on top 4, ship winner in a validated main.ts that writes entry.txt atomically mode 0644. No GitHub repo, no submit — parent handles that.
